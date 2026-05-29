@@ -1,0 +1,31 @@
+# RocketRide scaffolding
+.rocketride/
+
+# Model artifacts — too large for git; hosted on Hugging Face Hub instead
+artifacts_xlmr/
+artifacts_sklearn/
+checkpoint-*/
+tmp_trainer/
+*.safetensors
+*.joblib
+*.bin
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# OS / editor
+.DS_Store
+.ipynb_checkpoints/
+
+# AI-tooling scaffolding — not part of this project, kept out of the public repo
+CLAUDE.md
+.claude/
+.github/copilot-instructions.md
+
+# Space deploy helpers (pushed to the Space, not needed in the GitHub repo)
+SPACE_README.md
+space-requirements.txt

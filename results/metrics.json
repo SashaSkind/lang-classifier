@@ -1,0 +1,11 @@
+{
+  "model": "xlm-roberta-base (fine-tuned)",
+  "dataset": "papluca/language-identification",
+  "split": "test",
+  "n": 10000,
+  "accuracy": 0.9962,
+  "precision": 0.9963,
+  "recall": 0.9962,
+  "f1": 0.9962,
+  "num_languages": 20
+}

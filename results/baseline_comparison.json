@@ -1,0 +1,26 @@
+{
+  "dataset": "papluca/language-identification",
+  "split": "test",
+  "n": 10000,
+  "num_languages": 20,
+  "results": [
+    {
+      "model": "XLM-RoBERTa (fine-tuned)",
+      "type": "transformer",
+      "accuracy": 0.9962,
+      "f1": 0.9962
+    },
+    {
+      "model": "Logistic Regression + TF-IDF",
+      "type": "classical baseline",
+      "accuracy": 0.8915,
+      "f1": 0.8899
+    },
+    {
+      "model": "Multinomial Naive Bayes + TF-IDF",
+      "type": "classical baseline",
+      "accuracy": 0.8612,
+      "f1": 0.8474
+    }
+  ]
+}
